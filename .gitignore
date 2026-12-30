@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+server/dist/
+client/dist/
+
+# Local database (runtime data, recreated/seeded automatically)
+server/data/
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs & caches
+*.log
+*.tsbuildinfo
+.vite/
+
+# Editors and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

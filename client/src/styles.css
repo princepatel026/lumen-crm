@@ -1,0 +1,31 @@
+/* Lumen CRM — stylesheet entry. Sections live in ./styles/*.css */
+@import './styles/base.css';
+@import './styles/overlays.css';
+@import './styles/layout.css';
+@import './styles/dashboard.css';
+@import './styles/features.css';
+@import './styles/pages.css';
+@import './styles/responsive.css';
+
+/* Global scrollbar polish */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbc5b8 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: #cfc9bc;
+  border-radius: 999px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #b5ae9f;
+  background-clip: content-box;
+}
